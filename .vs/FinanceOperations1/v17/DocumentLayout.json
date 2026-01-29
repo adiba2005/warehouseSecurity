@@ -46,8 +46,7 @@
               "RelativeToolTip": "..\\..\\..\\..\\..\\AOSService\\PackagesLocalDirectory\\bin\\XppSource\\Dynamicspedia XDS examples\\AxTable_MyInventLocations.xpp",
               "ViewState": "AgIAACYAAAAAAAAAAAAAwAIAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-01-29T09:53:12.21Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T09:53:12.21Z"
             },
             {
               "$type": "Document",
@@ -58,8 +57,7 @@
               "ToolTip": "C:\\AOSService\\PackagesLocalDirectory\\DynamicspediaXDSexamples\\Dynamicspedia XDS examples\\AxSecurityPolicy\\InventLocationSecurity_Group.xml\r\nType: SecurityPolicy\r\nModel: Dynamicspedia XDS examples",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
               "OverriddenToolTip": "C:\\AOSService\\PackagesLocalDirectory\\DynamicspediaXDSexamples\\Dynamicspedia XDS examples\\AxSecurityPolicy\\InventLocationSecurity_Group.xml\r\nType: SecurityPolicy\r\nModel: Dynamicspedia XDS examples",
-              "WhenOpened": "2026-01-29T09:52:53.043Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T09:52:53.043Z"
             },
             {
               "$type": "Document",
@@ -70,8 +68,7 @@
               "ToolTip": "C:\\AOSService\\PackagesLocalDirectory\\DynamicspediaXDSexamples\\Dynamicspedia XDS examples\\AxTable\\InventLocationSecurityUserMapping.xml\r\nType: Table\r\nModel: Dynamicspedia XDS examples",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
               "OverriddenToolTip": "C:\\AOSService\\PackagesLocalDirectory\\DynamicspediaXDSexamples\\Dynamicspedia XDS examples\\AxTable\\InventLocationSecurityUserMapping.xml\r\nType: Table\r\nModel: Dynamicspedia XDS examples",
-              "WhenOpened": "2026-01-29T09:51:51.194Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T09:51:51.194Z"
             }
           ]
         }
