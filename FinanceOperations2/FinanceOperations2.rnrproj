@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <BuildTasksDirectory Condition=" '$(BuildTasksDirectory)' == ''">$(MSBuildProgramFiles32)\MSBuild\Microsoft\Dynamics\AX</BuildTasksDirectory>
+    <Model>Dynamicspedia XDS examples</Model>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <OutputPath>bin</OutputPath>
+    <SchemaVersion>2.0</SchemaVersion>
+    <GenerateCrossReferences>True</GenerateCrossReferences>
+    <RunAppCheckerRules>False</RunAppCheckerRules>
+    <LogAppcheckerDiagsAsErrors>False</LogAppcheckerDiagsAsErrors>
+    <DeployOnline>False</DeployOnline>
+    <ProjectGuid>{1590d4b7-77b7-4356-ae23-cf0b861c02e0}</ProjectGuid>
+    <Name>FinanceOperations2</Name>
+    <RootNamespace>FinanceOperations2</RootNamespace>
+    <StartupObject>InventLocationSecurity</StartupObject>
+    <StartupType>MenuItemDisplay</StartupType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <Configuration>Debug</Configuration>
+    <DBSyncInBuild>True</DBSyncInBuild>
+    <GenerateFormAdaptors>False</GenerateFormAdaptors>
+    <Company>
+    </Company>
+    <Partition>initial</Partition>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DataEntityExpandParentChildRelations>False</DataEntityExpandParentChildRelations>
+    <DataEntityUseLabelTextAsFieldName>False</DataEntityUseLabelTextAsFieldName>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="Base Enums\" />
+    <Folder Include="Classes\" />
+    <Folder Include="Display Menu Items\" />
+    <Folder Include="Forms\" />
+    <Folder Include="Menu Extensions\" />
+    <Folder Include="Security Duties\" />
+    <Folder Include="Security Policies\" />
+    <Folder Include="Security Privileges\" />
+    <Folder Include="Simple Queries\" />
+    <Folder Include="Tables\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="AxClass\SysListPanel_InventLocationSecurityUser">
+      <SubType>Content</SubType>
+      <Name>SysListPanel_InventLocationSecurityUser</Name>
+      <Link>Classes\SysListPanel_InventLocationSecurityUser</Link>
+    </Content>
+    <Content Include="AxEnum\InventLocationSecurityType">
+      <SubType>Content</SubType>
+      <Name>InventLocationSecurityType</Name>
+      <Link>Base Enums\InventLocationSecurityType</Link>
+    </Content>
+    <Content Include="AxForm\InventLocationSecurity">
+      <SubType>Content</SubType>
+      <Name>InventLocationSecurity</Name>
+      <Link>Forms\InventLocationSecurity</Link>
+    </Content>
+    <Content Include="AxMenuExtension\SystemAdministration.XDSExampleWarehouse">
+      <SubType>Content</SubType>
+      <Name>SystemAdministration.XDSExampleWarehouse</Name>
+      <Link>Menu Extensions\SystemAdministration.XDSExampleWarehouse</Link>
+    </Content>
+    <Content Include="AxMenuItemDisplay\InventLocationSecurity">
+      <SubType>Content</SubType>
+      <Name>InventLocationSecurity</Name>
+      <Link>Display Menu Items\InventLocationSecurity</Link>
+    </Content>
+    <Content Include="AxQuery\InventLocationSecurity">
+      <SubType>Content</SubType>
+      <Name>InventLocationSecurity</Name>
+      <Link>Simple Queries\InventLocationSecurity</Link>
+    </Content>
+    <Content Include="AxSecurityDuty\InventLocationSecurityMaintain">
+      <SubType>Content</SubType>
+      <Name>InventLocationSecurityMaintain</Name>
+      <Link>Security Duties\InventLocationSecurityMaintain</Link>
+    </Content>
+    <Content Include="AxSecurityPolicy\InventLocationSecurity_Group">
+      <SubType>Content</SubType>
+      <Name>InventLocationSecurity_Group</Name>
+      <Link>Security Policies\InventLocationSecurity_Group</Link>
+    </Content>
+    <Content Include="AxSecurityPolicy\InventLocationSecurity_Worksheet">
+      <SubType>Content</SubType>
+      <Name>InventLocationSecurity_Worksheet</Name>
+      <Link>Security Policies\InventLocationSecurity_Worksheet</Link>
+    </Content>
+    <Content Include="AxSecurityPrivilege\InventLocationSecurityMaintain">
+      <SubType>Content</SubType>
+      <Name>InventLocationSecurityMaintain</Name>
+      <Link>Security Privileges\InventLocationSecurityMaintain</Link>
+    </Content>
+    <Content Include="AxTable\InventLocationSecurityUserMapping">
+      <SubType>Content</SubType>
+      <Name>InventLocationSecurityUserMapping</Name>
+      <Link>Tables\InventLocationSecurityUserMapping</Link>
+    </Content>
+    <Content Include="AxTable\InventLocationSecurityUserSetting">
+      <SubType>Content</SubType>
+      <Name>InventLocationSecurityUserSetting</Name>
+      <Link>Tables\InventLocationSecurityUserSetting</Link>
+    </Content>
+    <Content Include="AxTable\MyInventLocations">
+      <SubType>Content</SubType>
+      <Name>MyInventLocations</Name>
+      <Link>Tables\MyInventLocations</Link>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.Common.targets" />
+  <Import Project="$(BuildTasksDirectory)\Microsoft.Dynamics.Framework.Tools.BuildTasks.17.0.targets" />
+</Project>

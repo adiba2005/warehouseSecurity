@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.36105.23 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FC65038C-1B2F-41E1-A629-BED71D161FFF}") = "FinanceOperations1 (ISV) [Fleet Management]", "FinanceOperations1\FinanceOperations1.rnrproj", "{EEE03326-F020-449B-8843-52F5FB951666}"
+EndProject
+Project("{FC65038C-1B2F-41E1-A629-BED71D161FFF}") = "FinanceOperations2 (ISV) [Dynamicspedia XDS examples]", "FinanceOperations2\FinanceOperations2.rnrproj", "{1590D4B7-77B7-4356-AE23-CF0B861C02E0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EEE03326-F020-449B-8843-52F5FB951666}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EEE03326-F020-449B-8843-52F5FB951666}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1590D4B7-77B7-4356-AE23-CF0B861C02E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1590D4B7-77B7-4356-AE23-CF0B861C02E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {92F25421-5CAC-4F80-83D1-63D65F36F589}
+	EndGlobalSection
+EndGlobal
